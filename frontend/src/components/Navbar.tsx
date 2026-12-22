@@ -3,13 +3,14 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { BarChart3, BookOpen, Building2, Compass, FlaskConical, Layers, Menu, ShieldCheck, X } from "lucide-react";
+import { BarChart3, BookOpen, Building2, Compass, FileText, FlaskConical, Layers, Menu, ShieldCheck, X } from "lucide-react";
 
 const NAV_ITEMS = [
   { href: "/explorar", label: "Explorar series", icon: Layers },
   { href: "/comparar", label: "Comparar", icon: BarChart3 },
   { href: "/research", label: "Modo Research", icon: FlaskConical },
   { href: "/estructura-industria", label: "Estructura de la industria", icon: Building2 },
+  { href: "/informe-empresas", label: "Informe de empresas", icon: FileText },
   { href: "/cadena-textil", label: "Cadena NCM", icon: Compass },
   { href: "/glosario", label: "Glosario", icon: BookOpen },
   { href: "/data-auditor", label: "Data Auditor", icon: ShieldCheck },
@@ -20,7 +21,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
+    <header className="print:hidden sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link href="/" className="flex items-center gap-2.5">
           <div className="flex h-8 min-w-[2.25rem] px-1.5 items-center justify-center rounded-md bg-navy text-xs font-bold tracking-tight text-white shadow-sm">
@@ -36,7 +37,7 @@ export function Navbar() {
           </div>
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Navegación principal">
+        <nav className="hidden items-center gap-1 xl:flex" aria-label="Navegación principal">
           {NAV_ITEMS.map((item) => {
             const Icon = item.icon;
             const active = pathname === item.href || (item.href !== "/" && pathname?.startsWith(item.href));
@@ -59,7 +60,7 @@ export function Navbar() {
 
         <button
           type="button"
-          className="inline-flex items-center justify-center rounded-md border border-slate-200 p-1.5 text-slate-700 md:hidden"
+          className="inline-flex items-center justify-center rounded-md border border-slate-200 p-1.5 text-slate-700 xl:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Abrir menú"
         >
@@ -68,7 +69,7 @@ export function Navbar() {
       </div>
 
       {open && (
-        <div className="border-t border-slate-200 bg-white px-4 py-3 md:hidden">
+        <div className="border-t border-slate-200 bg-white px-4 py-3 xl:hidden">
           <nav className="flex flex-col gap-1">
             {NAV_ITEMS.map((item) => {
               const Icon = item.icon;

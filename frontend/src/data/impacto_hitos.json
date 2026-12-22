@@ -1,0 +1,531 @@
+{
+ "empresas": [
+  {
+   "anio": 2015,
+   "textil": 3034,
+   "confeccion": 3649,
+   "industria": 58354,
+   "total": 609164
+  },
+  {
+   "anio": 2016,
+   "textil": 2990,
+   "confeccion": 3559,
+   "industria": 57850,
+   "total": 608327
+  },
+  {
+   "anio": 2017,
+   "textil": 2931,
+   "confeccion": 3440,
+   "industria": 57107,
+   "total": 609184
+  },
+  {
+   "anio": 2018,
+   "textil": 2812,
+   "confeccion": 3226,
+   "industria": 55591,
+   "total": 599169
+  },
+  {
+   "anio": 2019,
+   "textil": 2662,
+   "confeccion": 2957,
+   "industria": 53505,
+   "total": 579975
+  },
+  {
+   "anio": 2020,
+   "textil": 2620,
+   "confeccion": 2736,
+   "industria": 52337,
+   "total": 553791
+  },
+  {
+   "anio": 2021,
+   "textil": 2631,
+   "confeccion": 2674,
+   "industria": 52692,
+   "total": 553449
+  },
+  {
+   "anio": 2022,
+   "textil": 2712,
+   "confeccion": 2914,
+   "industria": 54224,
+   "total": 571164
+  },
+  {
+   "anio": 2023,
+   "textil": 2773,
+   "confeccion": 3021,
+   "industria": 54970,
+   "total": 573008
+  },
+  {
+   "anio": 2024,
+   "textil": 2729,
+   "confeccion": 2891,
+   "industria": 54070,
+   "total": 558317
+  }
+ ],
+ "empleo": [
+  {
+   "periodo": "2023-T1",
+   "textil": 62749,
+   "confeccion": 40041,
+   "industria": 1266022,
+   "total": 6795096
+  },
+  {
+   "periodo": "2023-T2",
+   "textil": 63216,
+   "confeccion": 40671,
+   "industria": 1267634,
+   "total": 6787306
+  },
+  {
+   "periodo": "2023-T3",
+   "textil": 63527,
+   "confeccion": 41357,
+   "industria": 1273570,
+   "total": 6817514
+  },
+  {
+   "periodo": "2023-T4",
+   "textil": 63006,
+   "confeccion": 41789,
+   "industria": 1269521,
+   "total": 6810746
+  },
+  {
+   "periodo": "2024-T1",
+   "textil": 61979,
+   "confeccion": 40772,
+   "industria": 1268371,
+   "total": 6770026
+  },
+  {
+   "periodo": "2024-T2",
+   "textil": 60272,
+   "confeccion": 39529,
+   "industria": 1244441,
+   "total": 6649556
+  },
+  {
+   "periodo": "2024-T3",
+   "textil": 59721,
+   "confeccion": 39057,
+   "industria": 1238096,
+   "total": 6635526
+  },
+  {
+   "periodo": "2024-T4",
+   "textil": 59425,
+   "confeccion": 39404,
+   "industria": 1243203,
+   "total": 6693070
+  },
+  {
+   "periodo": "2025-T1",
+   "textil": 58995,
+   "confeccion": 39322,
+   "industria": 1249599,
+   "total": 6733104
+  },
+  {
+   "periodo": "2025-T2",
+   "textil": 58614,
+   "confeccion": 38677,
+   "industria": 1234117,
+   "total": 6673746
+  },
+  {
+   "periodo": "2025-T3",
+   "textil": 57183,
+   "confeccion": 37843,
+   "industria": 1223514,
+   "total": 6637378
+  },
+  {
+   "periodo": "2025-T4",
+   "textil": 54342,
+   "confeccion": 36937,
+   "industria": 1207639,
+   "total": 6623172
+  },
+  {
+   "periodo": "2026-T1",
+   "textil": 51897,
+   "confeccion": 35738,
+   "industria": 1202351,
+   "total": 6626083
+  },
+  {
+   "periodo": "2026-T2",
+   "textil": 50154,
+   "confeccion": 34056,
+   "industria": 1180077,
+   "total": 6535901
+  }
+ ],
+ "importaciones": [
+  {
+   "mes": "2023-01",
+   "prendas_t": 1055.1,
+   "prendas_usd": 24.64,
+   "cadena_t": 23070.0,
+   "cadena_usd": 122.75
+  },
+  {
+   "mes": "2023-02",
+   "prendas_t": 1456.6,
+   "prendas_usd": 35.06,
+   "cadena_t": 19374.1,
+   "cadena_usd": 113.35
+  },
+  {
+   "mes": "2023-03",
+   "prendas_t": 2461.9,
+   "prendas_usd": 56.91,
+   "cadena_t": 25020.5,
+   "cadena_usd": 160.25
+  },
+  {
+   "mes": "2023-04",
+   "prendas_t": 1785.0,
+   "prendas_usd": 38.25,
+   "cadena_t": 19360.9,
+   "cadena_usd": 118.88
+  },
+  {
+   "mes": "2023-05",
+   "prendas_t": 1822.8,
+   "prendas_usd": 32.93,
+   "cadena_t": 24118.8,
+   "cadena_usd": 133.36
+  },
+  {
+   "mes": "2023-06",
+   "prendas_t": 1287.5,
+   "prendas_usd": 32.11,
+   "cadena_t": 25592.7,
+   "cadena_usd": 136.09
+  },
+  {
+   "mes": "2023-07",
+   "prendas_t": 916.7,
+   "prendas_usd": 21.39,
+   "cadena_t": 24608.8,
+   "cadena_usd": 122.68
+  },
+  {
+   "mes": "2023-08",
+   "prendas_t": 1097.8,
+   "prendas_usd": 28.33,
+   "cadena_t": 29060.5,
+   "cadena_usd": 144.43
+  },
+  {
+   "mes": "2023-09",
+   "prendas_t": 1072.1,
+   "prendas_usd": 30.52,
+   "cadena_t": 23883.4,
+   "cadena_usd": 123.47
+  },
+  {
+   "mes": "2023-10",
+   "prendas_t": 1065.3,
+   "prendas_usd": 27.06,
+   "cadena_t": 27024.0,
+   "cadena_usd": 129.13
+  },
+  {
+   "mes": "2023-11",
+   "prendas_t": 1131.2,
+   "prendas_usd": 25.27,
+   "cadena_t": 25254.2,
+   "cadena_usd": 121.81
+  },
+  {
+   "mes": "2023-12",
+   "prendas_t": 709.8,
+   "prendas_usd": 17.36,
+   "cadena_t": 17268.1,
+   "cadena_usd": 81.44
+  },
+  {
+   "mes": "2024-01",
+   "prendas_t": 1272.5,
+   "prendas_usd": 30.9,
+   "cadena_t": 22752.4,
+   "cadena_usd": 114.82
+  },
+  {
+   "mes": "2024-02",
+   "prendas_t": 1340.3,
+   "prendas_usd": 29.53,
+   "cadena_t": 13109.6,
+   "cadena_usd": 83.36
+  },
+  {
+   "mes": "2024-03",
+   "prendas_t": 1493.9,
+   "prendas_usd": 31.77,
+   "cadena_t": 14604.7,
+   "cadena_usd": 87.27
+  },
+  {
+   "mes": "2024-04",
+   "prendas_t": 1604.2,
+   "prendas_usd": 30.11,
+   "cadena_t": 16613.1,
+   "cadena_usd": 92.05
+  },
+  {
+   "mes": "2024-05",
+   "prendas_t": 862.7,
+   "prendas_usd": 20.09,
+   "cadena_t": 15791.3,
+   "cadena_usd": 81.21
+  },
+  {
+   "mes": "2024-06",
+   "prendas_t": 844.3,
+   "prendas_usd": 21.43,
+   "cadena_t": 12066.3,
+   "cadena_usd": 68.7
+  },
+  {
+   "mes": "2024-07",
+   "prendas_t": 1009.8,
+   "prendas_usd": 25.41,
+   "cadena_t": 18124.3,
+   "cadena_usd": 93.56
+  },
+  {
+   "mes": "2024-08",
+   "prendas_t": 859.5,
+   "prendas_usd": 20.84,
+   "cadena_t": 15501.5,
+   "cadena_usd": 80.32
+  },
+  {
+   "mes": "2024-09",
+   "prendas_t": 1372.0,
+   "prendas_usd": 37.59,
+   "cadena_t": 22375.8,
+   "cadena_usd": 121.08
+  },
+  {
+   "mes": "2024-10",
+   "prendas_t": 1643.2,
+   "prendas_usd": 36.96,
+   "cadena_t": 27209.0,
+   "cadena_usd": 129.56
+  },
+  {
+   "mes": "2024-11",
+   "prendas_t": 1218.3,
+   "prendas_usd": 30.17,
+   "cadena_t": 24897.5,
+   "cadena_usd": 111.99
+  },
+  {
+   "mes": "2024-12",
+   "prendas_t": 1489.1,
+   "prendas_usd": 30.42,
+   "cadena_t": 28555.0,
+   "cadena_usd": 123.48
+  },
+  {
+   "mes": "2025-01",
+   "prendas_t": 1962.3,
+   "prendas_usd": 39.79,
+   "cadena_t": 34235.0,
+   "cadena_usd": 142.82
+  },
+  {
+   "mes": "2025-02",
+   "prendas_t": 3378.4,
+   "prendas_usd": 58.18,
+   "cadena_t": 31987.9,
+   "cadena_usd": 151.01
+  },
+  {
+   "mes": "2025-03",
+   "prendas_t": 2633.5,
+   "prendas_usd": 44.18,
+   "cadena_t": 30283.0,
+   "cadena_usd": 134.03
+  },
+  {
+   "mes": "2025-04",
+   "prendas_t": 4641.6,
+   "prendas_usd": 81.64,
+   "cadena_t": 37219.0,
+   "cadena_usd": 183.28
+  },
+  {
+   "mes": "2025-05",
+   "prendas_t": 2157.9,
+   "prendas_usd": 41.85,
+   "cadena_t": 28233.4,
+   "cadena_usd": 129.32
+  },
+  {
+   "mes": "2025-06",
+   "prendas_t": 2449.5,
+   "prendas_usd": 42.69,
+   "cadena_t": 30451.1,
+   "cadena_usd": 130.34
+  },
+  {
+   "mes": "2025-07",
+   "prendas_t": 2323.7,
+   "prendas_usd": 47.12,
+   "cadena_t": 32656.3,
+   "cadena_usd": 140.01
+  },
+  {
+   "mes": "2025-08",
+   "prendas_t": 3292.6,
+   "prendas_usd": 65.75,
+   "cadena_t": 33069.3,
+   "cadena_usd": 155.25
+  },
+  {
+   "mes": "2025-09",
+   "prendas_t": 3991.7,
+   "prendas_usd": 72.49,
+   "cadena_t": 38301.8,
+   "cadena_usd": 176.25
+  },
+  {
+   "mes": "2025-10",
+   "prendas_t": 4400.6,
+   "prendas_usd": 80.05,
+   "cadena_t": 41061.3,
+   "cadena_usd": 184.52
+  },
+  {
+   "mes": "2025-11",
+   "prendas_t": 2874.6,
+   "prendas_usd": 45.5,
+   "cadena_t": 30156.6,
+   "cadena_usd": 124.64
+  },
+  {
+   "mes": "2025-12",
+   "prendas_t": 3964.1,
+   "prendas_usd": 61.95,
+   "cadena_t": 29814.6,
+   "cadena_usd": 137.56
+  },
+  {
+   "mes": "2026-01",
+   "prendas_t": 4489.8,
+   "prendas_usd": 73.83,
+   "cadena_t": 26264.1,
+   "cadena_usd": 137.22
+  },
+  {
+   "mes": "2026-02",
+   "prendas_t": 5217.1,
+   "prendas_usd": 72.3,
+   "cadena_t": 23405.7,
+   "cadena_usd": 126.82
+  },
+  {
+   "mes": "2026-03",
+   "prendas_t": 6580.6,
+   "prendas_usd": 92.71,
+   "cadena_t": 31305.5,
+   "cadena_usd": 163.66
+  },
+  {
+   "mes": "2026-04",
+   "prendas_t": 6287.1,
+   "prendas_usd": 82.96,
+   "cadena_t": 29878.5,
+   "cadena_usd": 152.87
+  },
+  {
+   "mes": "2026-05",
+   "prendas_t": 2916.4,
+   "prendas_usd": 47.44,
+   "cadena_t": 21390.0,
+   "cadena_usd": 108.52
+  },
+  {
+   "mes": "2026-06",
+   "prendas_t": 2954.9,
+   "prendas_usd": 50.15,
+   "cadena_t": 26442.4,
+   "cadena_usd": 122.84
+  },
+  {
+   "mes": "2026-07",
+   "prendas_t": 2858.4,
+   "prendas_usd": 48.88,
+   "cadena_t": 22152.6,
+   "cadena_usd": 113.42
+  },
+  {
+   "mes": "2026-08",
+   "prendas_t": 3763.7,
+   "prendas_usd": 66.12,
+   "cadena_t": 24784.2,
+   "cadena_usd": 137.54
+  },
+  {
+   "mes": "2026-09",
+   "prendas_t": 3904.0,
+   "prendas_usd": 68.56,
+   "cadena_t": 30640.9,
+   "cadena_usd": 152.28
+  },
+  {
+   "mes": "2026-10",
+   "prendas_t": 4136.9,
+   "prendas_usd": 69.72,
+   "cadena_t": 29808.1,
+   "cadena_usd": 152.79
+  },
+  {
+   "mes": "2026-11",
+   "prendas_t": 3106.2,
+   "prendas_usd": 56.75,
+   "cadena_t": 27997.4,
+   "cadena_usd": 134.84
+  }
+ ],
+ "eneSep": {
+  "IPI_TEXTILES": {
+   "2023": 90.15,
+   "2024": 73.91,
+   "2025": 73.17,
+   "2026": 59.59
+  },
+  "IPI_PRENDAS_VESTIR": {
+   "2023": 90.67,
+   "2024": 83.24,
+   "2025": 88.05,
+   "2026": 78.43
+  },
+  "IPI_NIVEL_GENERAL_ORIG": {
+   "2023": 131.36,
+   "2024": 114.6,
+   "2025": 118.93,
+   "2026": 115.8
+  },
+  "PRECIO_RELATIVO_INDUMENTARIA": {
+   "2023": 114.59,
+   "2024": 90.97,
+   "2025": 83.9,
+   "2026": 71.02
+  }
+ }
+}

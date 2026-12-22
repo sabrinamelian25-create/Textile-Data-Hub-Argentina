@@ -9,6 +9,7 @@ import {
   CheckCircle2,
   Download,
   ExternalLink,
+  FileText,
   Filter,
   FlaskConical,
   History,
@@ -350,6 +351,13 @@ function IndustryStructureContent() {
           >
             <FlaskConical className="h-4 w-4" />
             Construir pregunta en Research
+          </Link>
+          <Link
+            href="/informe-empresas"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-4 py-2 text-xs font-semibold text-slate-800 hover:border-navy hover:text-navy"
+          >
+            <FileText className="h-4 w-4" />
+            Ver informe de empresas
           </Link>
         </div>
       </div>

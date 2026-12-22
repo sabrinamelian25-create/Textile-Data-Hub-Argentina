@@ -160,12 +160,20 @@ export default function HomePage() {
               <strong className="font-semibold text-slate-800">Posición en la cadena</strong>. Toda clasificación exige evidencia oficial verificable; ante falta de evidencia se registra <code className="rounded bg-slate-100 px-1 py-0.5 font-mono text-xs">UNKNOWN</code>.
             </p>
           </div>
-          <Link
-            href="/estructura-industria"
-            className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-navy px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-navy/90"
-          >
-            Abrir Estructura de la industria →
-          </Link>
+          <div className="flex shrink-0 flex-col gap-2">
+            <Link
+              href="/estructura-industria"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-lg bg-navy px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-navy/90"
+            >
+              Abrir Estructura de la industria →
+            </Link>
+            <Link
+              href="/informe-empresas"
+              className="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-navy hover:text-navy"
+            >
+              Ver informe de empresas →
+            </Link>
+          </div>
         </div>
       </section>
     </div>
