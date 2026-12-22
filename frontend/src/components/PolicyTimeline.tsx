@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import { ExternalLink } from "lucide-react";
 
 const MILESTONES = [
@@ -67,6 +68,9 @@ export function PolicyTimeline() {
         <p className="mt-4 text-xs leading-relaxed text-slate-500">
           Fuente: Informe sectorial 2026, Club de Economía · UADE.
         </p>
+        <Link href="/impacto-hitos" className="mt-5 inline-block text-sm font-semibold text-navy hover:underline">
+          Ver qué cambió en la industria →
+        </Link>
       </div>
 
       <ol className="lg:col-span-2">
