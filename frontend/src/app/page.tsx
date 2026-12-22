@@ -6,6 +6,7 @@ import { BarChart3, Building2, FlaskConical, Layers, Search, ShieldCheck } from 
 import { apiFetch } from "@/lib/api";
 import type { CategorySummary } from "@/lib/types";
 import { SearchBar } from "@/components/SearchBar";
+import { PolicyTimeline } from "@/components/PolicyTimeline";
 
 const DEFAULT_CATEGORIES: CategorySummary[] = [
   { code: "actividad_produccion", name: "Actividad y producción", short_description: "Producción industrial textil y de indumentaria, capacidad instalada y actividad manufacturera.", order: 1, verified_series_count: 9 },
@@ -97,6 +98,9 @@ export default function HomePage() {
           <span className="mt-4 text-sm font-medium text-white">Iniciar recorrido guiado →</span>
         </Link>
       </section>
+
+      {/* Hitos de apertura comercial */}
+      <PolicyTimeline />
 
       {/* Cinco dimensiones sectoriales */}
       <section>
